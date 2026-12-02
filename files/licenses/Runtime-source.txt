@@ -1,0 +1,5 @@
+CPython 3.12.16, Windows x86_64.
+https://github.com/astral-sh/python-build-standalone/releases/tag/20261124
+Source runtime archive SHA-256: 96694b50dcfde13d56e40346ddaa552a9cd650290e9b933cecf83c1d82226960
+GUI launcher: distlib (vendored with the distribution), relocatable Windows launcher.
+https://distlib.readthedocs.io/en/stable/tutorial.html#specifying-a-custom-executable-for-shebangs
